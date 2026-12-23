@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -114,16 +115,35 @@ p {
   color: white;
   text-decoration: none;
   font-weight: bold;
+  border: none;
+  cursor: pointer;
 }
 
 .button:hover {
   filter: brightness(1.2);
 }
 
+.cashapp-button {
+  background: #00c853;
+  color: #071b0d;
+  font-size: 18px;
+  padding: 17px 32px;
+}
+
+.cashapp-button:hover {
+  background: #39e879;
+}
+
+.payment-note {
+  font-size: 14px;
+  color: #aab4cc;
+}
+
 footer {
   padding: 40px 20px;
   color: #aab4cc;
 }
+
 </style>
 </head>
 
@@ -207,9 +227,32 @@ footer {
   <h2>Contribution Information</h2>
 
   <p>
-    Secure payment options are coming soon.
-    Please check back for our verified
-    contribution links.
+    Support the Cosmic Drive vision through Cash App.
+    Every contribution is appreciated.
+  </p>
+
+  <p>
+    <strong>Cash App:</strong> $Rooakph
+  </p>
+
+  <a
+    class="button cashapp-button"
+    href="https://cash.app/$Rooakph"
+    target="_blank"
+    rel="noopener noreferrer">
+    Contribute with Cash App
+  </a>
+
+  <p class="payment-note">
+    You will be redirected to Cash App to complete
+    your contribution. Please verify the recipient
+    before sending.
+  </p>
+
+  <p class="payment-note">
+    Contributions are voluntary and do not provide
+    business ownership, financial returns, or
+    rental reservations.
   </p>
 </section>
 
