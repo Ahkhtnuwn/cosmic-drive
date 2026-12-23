@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cosmic Drive | Drive Beyond Limits</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  background: radial-gradient(
+    ellipse at 70% 20%,
+    #38266b,
+    #10172e 50%,
+    #030711
+  );
+  min-height: 100vh;
+}
+
+header {
+  padding: 70px 20px;
+}
+
+.logo {
+  color: #66f5ff;
+  letter-spacing: 5px;
+  font-size: 18px;
+}
+
+h1 {
+  font-size: clamp(42px, 9vw, 85px);
+  margin: 30px 0 10px;
+  text-shadow: 0 0 35px #00cfff;
+}
+
+.subtitle {
+  color: #a7f7ff;
+  font-size: 22px;
+  letter-spacing: 3px;
+}
+
+.planet {
+  width: 210px;
+  height: 210px;
+  margin: 40px auto;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 30% 25%,
+    #b8ffff,
+    #16b9d5 35%,
+    #4134a0 70%,
+    #080c2b
+  );
+  box-shadow:
+    0 0 50px #00d9ff,
+    0 0 110px #634aff;
+  animation: float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-18px); }
+}
+
+section {
+  max-width: 750px;
+  margin: 25px auto;
+  padding: 30px 22px;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(100,245,255,0.25);
+  border-radius: 22px;
+}
+
+h2 {
+  color: #78f6ff;
+}
+
+p {
+  line-height: 1.8;
+  color: #e0e5f3;
+}
+
+.goal {
+  font-size: 42px;
+  font-weight: bold;
+  color: #76ffdd;
+}
+
+.progress {
+  height: 16px;
+  background: #28314d;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.bar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg,#00e5ff,#a26bff);
+}
+
+.button {
+  display: inline-block;
+  padding: 15px 28px;
+  margin: 10px;
+  border-radius: 30px;
+  background: linear-gradient(90deg,#00c9d8,#7662ff);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.button:hover {
+  filter: brightness(1.2);
+}
+
+footer {
+  padding: 40px 20px;
+  color: #aab4cc;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">COSMIC DRIVE</div>
+
+  <h1>DRIVE BEYOND LIMITS</h1>
+
+  <div class="subtitle">
+    THE FUTURE OF PRIVATE MOBILITY
+  </div>
+
+  <div class="planet"></div>
+
+  <p>
+    Every great journey begins with a vision.
+    Help us take the first step toward building
+    an independent vehicle rental company.
+  </p>
+</header>
+
+<section>
+  <h2>Our Mission</h2>
+
+  <p>
+    Cosmic Drive is an early-stage business concept
+    founded by Casey Crabtree.
+
+    Our vision is to develop an independently owned
+    fleet of rental vehicles, offering convenient,
+    flexible transportation options.
+
+    We hope to grow from a local startup into
+    a nationally recognized mobility brand.
+  </p>
+</section>
+
+<section>
+  <h2>Help Launch Cosmic Drive</h2>
+
+  <p>
+    We're raising startup contributions to help
+    move this business concept toward reality.
+  </p>
+
+  <div class="goal">$2,500</div>
+
+  <p>Startup Fundraising Goal</p>
+
+  <div class="progress">
+    <div class="bar"></div>
+  </div>
+
+  <p>
+    Progress updates will be added as
+    contributions are verified.
+  </p>
+
+  <h2>Support the Vision</h2>
+
+  <p>
+    Every contribution helps support the
+    early stages of our entrepreneurial journey.
+  </p>
+
+  <p>
+    Contributions are voluntary gifts,
+    not investments or purchases.
+    They do not provide ownership,
+    returns, or rental reservations.
+  </p>
+
+  <a class="button" href="#payment">
+    Contribute
+  </a>
+</section>
+
+<section id="payment">
+  <h2>Contribution Information</h2>
+
+  <p>
+    Secure payment options are coming soon.
+    Please check back for our verified
+    contribution links.
+  </p>
+</section>
+
+<section>
+  <h2>Share Our Journey</h2>
+
+  <p>
+    Help spread the word about Cosmic Drive.
+  </p>
+
+  <a class="button"
+     href="https://twitter.com/intent/tweet?text=Discover%20Cosmic%20Drive%20-%20Drive%20Beyond%20Limits!"
+     target="_blank"
+     rel="noopener noreferrer">
+    Share on X
+  </a>
+</section>
+
+<footer>
+  COSMIC DRIVE<br>
+  DRIVE BEYOND LIMITS<br><br>
+  Founded by Casey Crabtree<br>
+  An early-stage automotive business concept
+</footer>
+
+</body>
+</html>
